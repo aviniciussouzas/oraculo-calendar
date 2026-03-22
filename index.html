@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oracle Calendar</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Oráculo de Trânsitos</p>
+        <h1 id="month-title">Carregando mês...</h1>
+        <p id="month-theme" class="theme"></p>
+        <div class="oracle-box">
+          <span class="oracle-label">Frase-oráculo</span>
+          <p id="month-oracle" class="oracle-text"></p>
+        </div>
+      </header>
+
+      <section class="summary-grid">
+        <article class="card">
+          <span class="card-label">Intensidade</span>
+          <p id="month-intensity" class="card-value">-</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">Áreas ativadas</span>
+          <div id="activated-areas" class="tag-list"></div>
+        </article>
+
+        <article class="card">
+          <span class="card-label">Tons dominantes</span>
+          <div id="dominant-tones" class="tag-list"></div>
+        </article>
+
+        <article class="card">
+          <span class="card-label">Dias de pico</span>
+          <div id="peak-days" class="tag-list"></div>
+        </article>
+      </section>
+
+<section class="panel">
+  <div class="panel-header">
+    <h2>Calendário de intensidade</h2>
+    <p>Densidade energética do mês, dia por dia</p>
+  </div>
+
+  <div class="calendar-legend">
+    <span class="legend-item"><span class="legend-dot level-0"></span> sem destaque</span>
+    <span class="legend-item"><span class="legend-dot level-1"></span> baixa</span>
+    <span class="legend-item"><span class="legend-dot level-2"></span> média</span>
+    <span class="legend-item"><span class="legend-dot level-3"></span> alta</span>
+    <span class="legend-item"><span class="legend-dot level-4"></span> pico</span>
+  </div>
+
+  <div class="calendar-weekdays">
+    <span>Dom</span>
+    <span>Seg</span>
+    <span>Ter</span>
+    <span>Qua</span>
+    <span>Qui</span>
+    <span>Sex</span>
+    <span>Sáb</span>
+  </div>
+
+  <div id="intensity-calendar" class="intensity-calendar"></div>
+
+</section>
+
+    <section class="panel day-panel" id="selected-day-panel" hidden>
+  <div class="panel-header">
+    <h2>Consulta do dia</h2>
+    <p id="selected-day-subtitle">Leitura detalhada do dia selecionado</p>
+  </div>
+
+  <div class="selected-day-summary">
+    <article class="card">
+      <span class="card-label">Data</span>
+      <p id="selected-day-date" class="card-value small">-</p>
+    </article>
+
+    <article class="card">
+      <span class="card-label">Intensidade</span>
+      <p id="selected-day-intensity" class="card-value">-</p>
+    </article>
+
+    <article class="card">
+      <span class="card-label">Energia</span>
+      <p id="selected-day-energy" class="card-value">-</p>
+    </article>
+
+    <article class="card">
+      <span class="card-label">Áreas dominantes</span>
+      <div id="selected-day-areas" class="tag-list"></div>
+    </article>
+  </div>
+
+  <div class="oracle-box day-oracle-box">
+    <span class="oracle-label">Frase do dia</span>
+    <p id="selected-day-oracle" class="oracle-text"></p>
+  </div>
+
+  <div class="panel-header" style="margin-top: 20px;">
+    <h2>Trânsitos do dia</h2>
+    <p>Eventos ativos na data escolhida</p>
+  </div>
+
+  <div id="selected-day-events" class="events-list"></div>
+</section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Pontos de atenção</h2>
+          <p>Cuidados práticos para o mês</p>
+        </div>
+        <ul id="care-points" class="care-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
